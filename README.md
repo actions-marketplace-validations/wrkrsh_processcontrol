@@ -8,6 +8,16 @@ links to the run's evidence, such as screenshots and a screen recording. No
 test code is written or maintained. Linux is the self-serve platform: a claim
 only another platform can show is reported as blocked.
 
+Teams use it when:
+
+- [Coding agents open pull requests](https://processcontrol.dev/test-ai-agent-pull-requests)
+  and "done" plus a green CI doesn't show the change works.
+- [A pull request should do what its description says](https://processcontrol.dev/verify-pull-request-claims),
+  claim by claim, with evidence.
+- [Keeping a Playwright suite passing costs more than it catches](https://processcontrol.dev/playwright-alternative).
+- [The app is a Linux desktop app](https://processcontrol.dev/desktop-app-testing),
+  not only a web page.
+
 This repository holds the GitHub Action, the setup steps for coding agents and
 the issue tracker. ProcessControl runs at
 [processcontrol.dev](https://processcontrol.dev); its source is not public.
